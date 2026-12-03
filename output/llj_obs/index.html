@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_f48a90762f54ddf0b9aecb9cade14ea8 {
+                #map_a25fd9a17612bb83ebc6f6193e06685e {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -346,17 +346,17 @@ function openSoundingBoth(stationKey) {
 <div style="position: fixed; top: 20px; left: 20px; z-index:9999;
             background:white; padding:8px 14px; border-radius:6px;
             box-shadow:0 1px 4px rgba(0,0,0,0.3); font-size:13px; font-family:sans-serif;">
-  <b>Data date:</b> 2026-12-03 14:32Z
+  <b>Data date:</b> 2026-12-03 15:18Z
 </div>
     
-            <div class="folium-map" id="map_f48a90762f54ddf0b9aecb9cade14ea8" ></div>
+            <div class="folium-map" id="map_a25fd9a17612bb83ebc6f6193e06685e" ></div>
         
 </body>
 <script>
     
     
-            var map_f48a90762f54ddf0b9aecb9cade14ea8 = L.map(
-                "map_f48a90762f54ddf0b9aecb9cade14ea8",
+            var map_a25fd9a17612bb83ebc6f6193e06685e = L.map(
+                "map_a25fd9a17612bb83ebc6f6193e06685e",
                 {
                     center: [48.90444444444443, -108.38513888888889],
                     crs: L.CRS.EPSG3857,
@@ -373,7 +373,7 @@ function openSoundingBoth(stationKey) {
 
         
     
-            var tile_layer_ae1908465c1b9238b3eaf5535f39d39e = L.tileLayer(
+            var tile_layer_4d31fab41f0ceab1d6ae17047e483a1d = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -390,17 +390,17 @@ function openSoundingBoth(stationKey) {
             );
         
     
-            tile_layer_ae1908465c1b9238b3eaf5535f39d39e.addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            tile_layer_4d31fab41f0ceab1d6ae17047e483a1d.addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var marker_e6c1773eb1d6371eeb7eea4cadd88982 = L.marker(
+            var marker_d35168097b7aa85d39a20b0989e9a73f = L.marker(
                 [82.5, -62.33],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_9b5c156006d06c82d4c026a0746e8b77 = L.divIcon({
+            var div_icon_a4844edbb6fe7e024f25faa584ac252c = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Alert\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Alert\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -408,7 +408,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_e6c1773eb1d6371eeb7eea4cadd88982.bindTooltip(
+            marker_d35168097b7aa85d39a20b0989e9a73f.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Alert<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -419,7 +419,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_e6c1773eb1d6371eeb7eea4cadd88982.getElement();
+                    const element = marker_d35168097b7aa85d39a20b0989e9a73f.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -427,17 +427,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_e6c1773eb1d6371eeb7eea4cadd88982.setIcon(div_icon_9b5c156006d06c82d4c026a0746e8b77);
+                marker_d35168097b7aa85d39a20b0989e9a73f.setIcon(div_icon_a4844edbb6fe7e024f25faa584ac252c);
             
     
-            var marker_94ada73045c4e5f9519cef324875ed78 = L.marker(
+            var marker_afafd25dfc5140dea3a49ab22433a84b = L.marker(
                 [79.98, -85.93],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_d6bee6cbf43815b285f37d51ee0f572a = L.divIcon({
+            var div_icon_4c20787e26498913d05508df9beac373 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Eureka\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Eureka\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -445,7 +445,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_94ada73045c4e5f9519cef324875ed78.bindTooltip(
+            marker_afafd25dfc5140dea3a49ab22433a84b.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Eureka<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -456,7 +456,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_94ada73045c4e5f9519cef324875ed78.getElement();
+                    const element = marker_afafd25dfc5140dea3a49ab22433a84b.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -464,17 +464,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_94ada73045c4e5f9519cef324875ed78.setIcon(div_icon_d6bee6cbf43815b285f37d51ee0f572a);
+                marker_afafd25dfc5140dea3a49ab22433a84b.setIcon(div_icon_4c20787e26498913d05508df9beac373);
             
     
-            var marker_6d6aa81c562725b7df199474fdea0eaf = L.marker(
+            var marker_1fe5ab9986f3897d9321ccf166979053 = L.marker(
                 [68.77, -81.23],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_d35b0e01b89123bdf643767cd4f0e16a = L.divIcon({
+            var div_icon_f86af298ae48141bc3a075b2a817e99f = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027HALL BEACH \u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027HALL BEACH \u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -482,7 +482,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_6d6aa81c562725b7df199474fdea0eaf.bindTooltip(
+            marker_1fe5ab9986f3897d9321ccf166979053.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>HALL BEACH <br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -493,7 +493,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_6d6aa81c562725b7df199474fdea0eaf.getElement();
+                    const element = marker_1fe5ab9986f3897d9321ccf166979053.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -501,17 +501,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_6d6aa81c562725b7df199474fdea0eaf.setIcon(div_icon_d35b0e01b89123bdf643767cd4f0e16a);
+                marker_1fe5ab9986f3897d9321ccf166979053.setIcon(div_icon_f86af298ae48141bc3a075b2a817e99f);
             
     
-            var marker_34f662aeae371a0c060d9e6b2c274ed8 = L.marker(
+            var marker_d991f181c3e5e8f6742aee3765649896 = L.marker(
                 [74.72, -94.98],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_bcb3f61ecb5f595b43cad49bbda8c961 = L.divIcon({
+            var div_icon_e3b828bc60194cf061573bb959c95c1f = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Resolute Bay\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Resolute Bay\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -519,7 +519,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_34f662aeae371a0c060d9e6b2c274ed8.bindTooltip(
+            marker_d991f181c3e5e8f6742aee3765649896.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Resolute Bay<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -530,7 +530,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_34f662aeae371a0c060d9e6b2c274ed8.getElement();
+                    const element = marker_d991f181c3e5e8f6742aee3765649896.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -538,17 +538,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_34f662aeae371a0c060d9e6b2c274ed8.setIcon(div_icon_bcb3f61ecb5f595b43cad49bbda8c961);
+                marker_d991f181c3e5e8f6742aee3765649896.setIcon(div_icon_e3b828bc60194cf061573bb959c95c1f);
             
     
-            var marker_194fbd87e3686941a7b391780953f38a = L.marker(
+            var marker_b2209f9e3d4a4a86136a82c7faccde1e = L.marker(
                 [70.49, -68.52],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_41ba1f68abcf57255120cad9a88043dd = L.divIcon({
+            var div_icon_bafeea3ecb5c8165400ceda28259f3bd = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Clyde River\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Clyde River\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -556,7 +556,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_194fbd87e3686941a7b391780953f38a.bindTooltip(
+            marker_b2209f9e3d4a4a86136a82c7faccde1e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Clyde River<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -567,7 +567,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_194fbd87e3686941a7b391780953f38a.getElement();
+                    const element = marker_b2209f9e3d4a4a86136a82c7faccde1e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -575,17 +575,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_194fbd87e3686941a7b391780953f38a.setIcon(div_icon_41ba1f68abcf57255120cad9a88043dd);
+                marker_b2209f9e3d4a4a86136a82c7faccde1e.setIcon(div_icon_bafeea3ecb5c8165400ceda28259f3bd);
             
     
-            var marker_19b8dad26d7ef96d9ad473202113a502 = L.marker(
+            var marker_6dde9b568e63c2affae6530cd4650e83 = L.marker(
                 [63.75, -68.53],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_fe01d2b4b84c5fc16191a1f098338cdc = L.divIcon({
+            var div_icon_6baa8610533a6aaa2f8b2967d8711d01 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Iqaluit\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Iqaluit\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -593,7 +593,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_19b8dad26d7ef96d9ad473202113a502.bindTooltip(
+            marker_6dde9b568e63c2affae6530cd4650e83.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Iqaluit<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -604,7 +604,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_19b8dad26d7ef96d9ad473202113a502.getElement();
+                    const element = marker_6dde9b568e63c2affae6530cd4650e83.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -612,17 +612,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_19b8dad26d7ef96d9ad473202113a502.setIcon(div_icon_fe01d2b4b84c5fc16191a1f098338cdc);
+                marker_6dde9b568e63c2affae6530cd4650e83.setIcon(div_icon_6baa8610533a6aaa2f8b2967d8711d01);
             
     
-            var marker_fbd5c2dbdf5aa6aaa3673978de65ed96 = L.marker(
+            var marker_a00e02700fd7c4d8301d2791ec10978e = L.marker(
                 [64.3, -96.0],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_2ecd4ed870d0514a9fe9f24b2984d256 = L.divIcon({
+            var div_icon_a0d254556096a5d57d97df7bdc0227b1 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Baker Lake\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Baker Lake\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -630,7 +630,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_fbd5c2dbdf5aa6aaa3673978de65ed96.bindTooltip(
+            marker_a00e02700fd7c4d8301d2791ec10978e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Baker Lake<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -641,7 +641,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_fbd5c2dbdf5aa6aaa3673978de65ed96.getElement();
+                    const element = marker_a00e02700fd7c4d8301d2791ec10978e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -649,17 +649,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_fbd5c2dbdf5aa6aaa3673978de65ed96.setIcon(div_icon_2ecd4ed870d0514a9fe9f24b2984d256);
+                marker_a00e02700fd7c4d8301d2791ec10978e.setIcon(div_icon_a0d254556096a5d57d97df7bdc0227b1);
             
     
-            var marker_bc49ac53dbed0dded9da7a87eb307c44 = L.marker(
+            var marker_876b613aa07a23da94dfaf218d0bfd4b = L.marker(
                 [62.82, -92.12],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_2bc0630c763fe68cb381e25ee5fbd351 = L.divIcon({
+            var div_icon_c3a243efebb82115f7b42fd39dddfcd1 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Rankin Inlet\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Rankin Inlet\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -667,7 +667,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_bc49ac53dbed0dded9da7a87eb307c44.bindTooltip(
+            marker_876b613aa07a23da94dfaf218d0bfd4b.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Rankin Inlet<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -678,7 +678,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_bc49ac53dbed0dded9da7a87eb307c44.getElement();
+                    const element = marker_876b613aa07a23da94dfaf218d0bfd4b.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -686,17 +686,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_bc49ac53dbed0dded9da7a87eb307c44.setIcon(div_icon_2bc0630c763fe68cb381e25ee5fbd351);
+                marker_876b613aa07a23da94dfaf218d0bfd4b.setIcon(div_icon_c3a243efebb82115f7b42fd39dddfcd1);
             
     
-            var marker_057f8cc4f6da3303a179665ea1fddf57 = L.marker(
+            var marker_11d8e0e9534cf4fc91760c3e85f97e28 = L.marker(
                 [58.1, -68.42],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_cbbf3537b31f3656234b59fbe8a200c7 = L.divIcon({
+            var div_icon_44b436993204e55e132a0635370f8541 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Kuujjuaq\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Kuujjuaq\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -704,7 +704,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_057f8cc4f6da3303a179665ea1fddf57.bindTooltip(
+            marker_11d8e0e9534cf4fc91760c3e85f97e28.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Kuujjuaq<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -715,7 +715,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_057f8cc4f6da3303a179665ea1fddf57.getElement();
+                    const element = marker_11d8e0e9534cf4fc91760c3e85f97e28.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -723,17 +723,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_057f8cc4f6da3303a179665ea1fddf57.setIcon(div_icon_cbbf3537b31f3656234b59fbe8a200c7);
+                marker_11d8e0e9534cf4fc91760c3e85f97e28.setIcon(div_icon_44b436993204e55e132a0635370f8541);
             
     
-            var marker_96d57109bc8479f0016bcdb4b951512e = L.marker(
+            var marker_1d96bbc5b74e1b897c8a84b2b4dc1300 = L.marker(
                 [53.31, -60.36],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_0bdaaaaf694ae3aab0e4a0d52afb809e = L.divIcon({
+            var div_icon_b62cff236ecc9079303c1b31f2e4ff0e = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Goose Bay\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Goose Bay\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -741,7 +741,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_96d57109bc8479f0016bcdb4b951512e.bindTooltip(
+            marker_1d96bbc5b74e1b897c8a84b2b4dc1300.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Goose Bay<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -752,7 +752,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_96d57109bc8479f0016bcdb4b951512e.getElement();
+                    const element = marker_1d96bbc5b74e1b897c8a84b2b4dc1300.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -760,17 +760,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_96d57109bc8479f0016bcdb4b951512e.setIcon(div_icon_0bdaaaaf694ae3aab0e4a0d52afb809e);
+                marker_1d96bbc5b74e1b897c8a84b2b4dc1300.setIcon(div_icon_b62cff236ecc9079303c1b31f2e4ff0e);
             
     
-            var marker_ee0a608fd89c71674d11aeca57e58950 = L.marker(
+            var marker_078742c780e7f717a2a4c0f35d295502 = L.marker(
                 [43.83, -66.08],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_93979a04d8753535efaacab763ff0e62 = L.divIcon({
+            var div_icon_b60bd774293f18eaebb9d58af4e0bff0 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Yarmouth\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Yarmouth\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -778,7 +778,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_ee0a608fd89c71674d11aeca57e58950.bindTooltip(
+            marker_078742c780e7f717a2a4c0f35d295502.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Yarmouth<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -789,7 +789,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_ee0a608fd89c71674d11aeca57e58950.getElement();
+                    const element = marker_078742c780e7f717a2a4c0f35d295502.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -797,17 +797,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_ee0a608fd89c71674d11aeca57e58950.setIcon(div_icon_93979a04d8753535efaacab763ff0e62);
+                marker_078742c780e7f717a2a4c0f35d295502.setIcon(div_icon_b60bd774293f18eaebb9d58af4e0bff0);
             
     
-            var marker_b8016d9696674d2e0b828907e739416f = L.marker(
+            var marker_a45e5f557528b230f502c0f8f0045d34 = L.marker(
                 [48.33, -70.99],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_c5b9ab968ac17d4ac3827ae827d80d09 = L.divIcon({
+            var div_icon_c8f716f1ecb3d4e63fb6d97dc1fbf371 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Bagotville\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Bagotville\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -815,7 +815,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_b8016d9696674d2e0b828907e739416f.bindTooltip(
+            marker_a45e5f557528b230f502c0f8f0045d34.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Bagotville<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -826,7 +826,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_b8016d9696674d2e0b828907e739416f.getElement();
+                    const element = marker_a45e5f557528b230f502c0f8f0045d34.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -834,17 +834,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_b8016d9696674d2e0b828907e739416f.setIcon(div_icon_c5b9ab968ac17d4ac3827ae827d80d09);
+                marker_a45e5f557528b230f502c0f8f0045d34.setIcon(div_icon_c8f716f1ecb3d4e63fb6d97dc1fbf371);
             
     
-            var marker_047ae2c058bac35dfcaaa24d9c88fa39 = L.marker(
+            var marker_d3396792f8bb2a59f66fe665af96a774 = L.marker(
                 [46.37, -75.98],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_add29f96d31d042c14863052ebdbdce9 = L.divIcon({
+            var div_icon_34043832946b352a87e8d86a30f67d71 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Maniwaki\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Maniwaki\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -852,7 +852,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_047ae2c058bac35dfcaaa24d9c88fa39.bindTooltip(
+            marker_d3396792f8bb2a59f66fe665af96a774.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Maniwaki<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -863,7 +863,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_047ae2c058bac35dfcaaa24d9c88fa39.getElement();
+                    const element = marker_d3396792f8bb2a59f66fe665af96a774.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -871,17 +871,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_047ae2c058bac35dfcaaa24d9c88fa39.setIcon(div_icon_add29f96d31d042c14863052ebdbdce9);
+                marker_d3396792f8bb2a59f66fe665af96a774.setIcon(div_icon_34043832946b352a87e8d86a30f67d71);
             
     
-            var marker_62127ef645706eeab0a6f844f0d1cc66 = L.marker(
+            var marker_751e398b013e0a75feebca8bb1737212 = L.marker(
                 [53.82, -89.87],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_9afc1fa29e397cd99288143c7cf82405 = L.divIcon({
+            var div_icon_ae7975c7b8a5455217781ff790b46682 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Big Trout Lake\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Big Trout Lake\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -889,7 +889,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_62127ef645706eeab0a6f844f0d1cc66.bindTooltip(
+            marker_751e398b013e0a75feebca8bb1737212.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Big Trout Lake<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -900,7 +900,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_62127ef645706eeab0a6f844f0d1cc66.getElement();
+                    const element = marker_751e398b013e0a75feebca8bb1737212.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -908,17 +908,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_62127ef645706eeab0a6f844f0d1cc66.setIcon(div_icon_9afc1fa29e397cd99288143c7cf82405);
+                marker_751e398b013e0a75feebca8bb1737212.setIcon(div_icon_ae7975c7b8a5455217781ff790b46682);
             
     
-            var marker_07952d93909565a0b46bbdf241bf328e = L.marker(
+            var marker_3debdc6af1e3891e8457a674942d4158 = L.marker(
                 [58.75, -94.07],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_83d297632436538fc7f756f900bad908 = L.divIcon({
+            var div_icon_4b7b8a88311987a0ed919ddaed65bffd = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Churchill\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Churchill\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -926,7 +926,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_07952d93909565a0b46bbdf241bf328e.bindTooltip(
+            marker_3debdc6af1e3891e8457a674942d4158.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Churchill<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -937,7 +937,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_07952d93909565a0b46bbdf241bf328e.getElement();
+                    const element = marker_3debdc6af1e3891e8457a674942d4158.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -945,17 +945,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_07952d93909565a0b46bbdf241bf328e.setIcon(div_icon_83d297632436538fc7f756f900bad908);
+                marker_3debdc6af1e3891e8457a674942d4158.setIcon(div_icon_4b7b8a88311987a0ed919ddaed65bffd);
             
     
-            var marker_c8f33287afb236bdc1778333031a1735 = L.marker(
+            var marker_4c39e78e1d3f333e044f85ff18a5b37e = L.marker(
                 [53.97, -101.1],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_374002f3f21c7b8d4f787c7ec1a57718 = L.divIcon({
+            var div_icon_84edc1813d1c9fd9bbecbae5bd37492b = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e31kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027The Pas\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027The Pas\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e45kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -963,7 +963,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_c8f33287afb236bdc1778333031a1735.bindTooltip(
+            marker_4c39e78e1d3f333e044f85ff18a5b37e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>The Pas<br>00Z: ✓ 31kt<800mb<br>12Z: ✓ 45kt<800mb</span>
                  </div>`,
@@ -974,7 +974,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_c8f33287afb236bdc1778333031a1735.getElement();
+                    const element = marker_4c39e78e1d3f333e044f85ff18a5b37e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -982,17 +982,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_c8f33287afb236bdc1778333031a1735.setIcon(div_icon_374002f3f21c7b8d4f787c7ec1a57718);
+                marker_4c39e78e1d3f333e044f85ff18a5b37e.setIcon(div_icon_84edc1813d1c9fd9bbecbae5bd37492b);
             
     
-            var marker_bcd45abace8a381c89f879967ccbe5c0 = L.marker(
+            var marker_ac6283578f5722af04d6a9a10a97077a = L.marker(
                 [53.55, -114.11],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_15ce22e47f83e19f5b37672933d60b14 = L.divIcon({
+            var div_icon_0c5501cb63d960eb5eac772647463f26 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e19kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Stoney Plain\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Stoney Plain\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e17kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1000,7 +1000,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_bcd45abace8a381c89f879967ccbe5c0.bindTooltip(
+            marker_ac6283578f5722af04d6a9a10a97077a.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Stoney Plain<br>00Z: ✓ 19kt<800mb<br>12Z: ✓ 17kt<800mb</span>
                  </div>`,
@@ -1011,7 +1011,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_bcd45abace8a381c89f879967ccbe5c0.getElement();
+                    const element = marker_ac6283578f5722af04d6a9a10a97077a.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1019,17 +1019,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_bcd45abace8a381c89f879967ccbe5c0.setIcon(div_icon_15ce22e47f83e19f5b37672933d60b14);
+                marker_ac6283578f5722af04d6a9a10a97077a.setIcon(div_icon_0c5501cb63d960eb5eac772647463f26);
             
     
-            var marker_8d6eb39a8708dd782dbdc8865dabb862 = L.marker(
+            var marker_808ad183a1a27174e78149b4a9275f37 = L.marker(
                 [60.02, -111.96],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_c1eb5b4ae610f3bee32d72117cad7f96 = L.divIcon({
+            var div_icon_b71a014e827ee2c8d8aca66d0ed3e937 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e27kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fort Smith\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fort Smith\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e20kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1037,7 +1037,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_8d6eb39a8708dd782dbdc8865dabb862.bindTooltip(
+            marker_808ad183a1a27174e78149b4a9275f37.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Fort Smith<br>00Z: ✓ 27kt<800mb<br>12Z: ✓ 20kt<800mb CB</span>
                  </div>`,
@@ -1048,7 +1048,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_8d6eb39a8708dd782dbdc8865dabb862.getElement();
+                    const element = marker_808ad183a1a27174e78149b4a9275f37.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1056,17 +1056,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_8d6eb39a8708dd782dbdc8865dabb862.setIcon(div_icon_c1eb5b4ae610f3bee32d72117cad7f96);
+                marker_808ad183a1a27174e78149b4a9275f37.setIcon(div_icon_b71a014e827ee2c8d8aca66d0ed3e937);
             
     
-            var marker_ebf8d3a9f5f3e91386c3559fd881b4f1 = L.marker(
+            var marker_f34b2d4a7f8ce9d344f04e0a43edfc3e = L.marker(
                 [65.28, -126.8],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_c28c26426db40580cbef4e16291d9515 = L.divIcon({
+            var div_icon_6d72c05f2f0f856e09de4e158bf1c6b1 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Norman Wells\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Norman Wells\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e16kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [92, 58],
   "iconAnchor": [13, 29],
@@ -1074,7 +1074,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_ebf8d3a9f5f3e91386c3559fd881b4f1.bindTooltip(
+            marker_f34b2d4a7f8ce9d344f04e0a43edfc3e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Norman Wells<br>00Z: ✗<br>12Z: ✓ 16kt<800mb TCU</span>
                  </div>`,
@@ -1085,7 +1085,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_ebf8d3a9f5f3e91386c3559fd881b4f1.getElement();
+                    const element = marker_f34b2d4a7f8ce9d344f04e0a43edfc3e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1093,17 +1093,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_ebf8d3a9f5f3e91386c3559fd881b4f1.setIcon(div_icon_c28c26426db40580cbef4e16291d9515);
+                marker_f34b2d4a7f8ce9d344f04e0a43edfc3e.setIcon(div_icon_6d72c05f2f0f856e09de4e158bf1c6b1);
             
     
-            var marker_6f8040ba6c6310e116ba8d77de712504 = L.marker(
+            var marker_3e00eb33131b860d775abaacc55e6376 = L.marker(
                 [60.72, -135.07],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_4facba7f3060f3081d3abbc2a31c376d = L.divIcon({
+            var div_icon_93a06b1029ad428137a533be77cecfa6 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#ff7f0e;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eCAPE 3J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:purple;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eMU 1J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e20kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Whitehorse\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Whitehorse\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e26kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1111,7 +1111,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_6f8040ba6c6310e116ba8d77de712504.bindTooltip(
+            marker_3e00eb33131b860d775abaacc55e6376.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Whitehorse<br>00Z: ✓ 20kt<800mb CB<br>12Z: ✓ 26kt<800mb CB</span>
                  </div>`,
@@ -1122,7 +1122,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_6f8040ba6c6310e116ba8d77de712504.getElement();
+                    const element = marker_3e00eb33131b860d775abaacc55e6376.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1130,17 +1130,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_6f8040ba6c6310e116ba8d77de712504.setIcon(div_icon_4facba7f3060f3081d3abbc2a31c376d);
+                marker_3e00eb33131b860d775abaacc55e6376.setIcon(div_icon_93a06b1029ad428137a533be77cecfa6);
             
     
-            var marker_7f25d2094f1e7095b3bd5eb231c05280 = L.marker(
+            var marker_73a14dbd6ddc2cf35fc989d54be7bd50 = L.marker(
                 [58.84, -122.6],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_3b495010601bdfd9df2ea36090ce6963 = L.divIcon({
+            var div_icon_cee5991dc64c9767ee702753c1a9f188 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e25kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fort Nelson\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fort Nelson\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e20kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1148,7 +1148,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_7f25d2094f1e7095b3bd5eb231c05280.bindTooltip(
+            marker_73a14dbd6ddc2cf35fc989d54be7bd50.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Fort Nelson<br>00Z: ✓ 25kt<800mb TCU<br>12Z: ✓ 20kt<800mb CB</span>
                  </div>`,
@@ -1159,7 +1159,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_7f25d2094f1e7095b3bd5eb231c05280.getElement();
+                    const element = marker_73a14dbd6ddc2cf35fc989d54be7bd50.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1167,17 +1167,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_7f25d2094f1e7095b3bd5eb231c05280.setIcon(div_icon_3b495010601bdfd9df2ea36090ce6963);
+                marker_73a14dbd6ddc2cf35fc989d54be7bd50.setIcon(div_icon_cee5991dc64c9767ee702753c1a9f188);
             
     
-            var marker_d015fe88baefeb215cf71fca84b70bba = L.marker(
+            var marker_be0d9706658d1d1354d8fd0c7c5d2905 = L.marker(
                 [68.3, -133.48],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_a20482fe99e2f315560fb04b596ea237 = L.divIcon({
+            var div_icon_c53d8d51b13f759f24631aa175026f30 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#ff7f0e;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eCAPE 1J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e11kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Inuvik\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Inuvik\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e14kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1185,7 +1185,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_d015fe88baefeb215cf71fca84b70bba.bindTooltip(
+            marker_be0d9706658d1d1354d8fd0c7c5d2905.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Inuvik<br>00Z: ✓ 11kt<800mb<br>12Z: ✓ 14kt<800mb TCU</span>
                  </div>`,
@@ -1196,7 +1196,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_d015fe88baefeb215cf71fca84b70bba.getElement();
+                    const element = marker_be0d9706658d1d1354d8fd0c7c5d2905.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1204,17 +1204,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_d015fe88baefeb215cf71fca84b70bba.setIcon(div_icon_a20482fe99e2f315560fb04b596ea237);
+                marker_be0d9706658d1d1354d8fd0c7c5d2905.setIcon(div_icon_c53d8d51b13f759f24631aa175026f30);
             
     
-            var marker_9b88dfb0607aeed190a1962a193d5594 = L.marker(
+            var marker_143ae36b46ec1a5aa7c6133dff2e2fa3 = L.marker(
                 [53.88, -122.68],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_8c440482cce5c5dab4e8c98d502f5306 = L.divIcon({
+            var div_icon_876c351a905544de4fb621c2af5df81d = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e26kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Prince George\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Prince George\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e15kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1222,7 +1222,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_9b88dfb0607aeed190a1962a193d5594.bindTooltip(
+            marker_143ae36b46ec1a5aa7c6133dff2e2fa3.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Prince George<br>00Z: ✓ 26kt<800mb<br>12Z: ✓ 15kt<800mb</span>
                  </div>`,
@@ -1233,7 +1233,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_9b88dfb0607aeed190a1962a193d5594.getElement();
+                    const element = marker_143ae36b46ec1a5aa7c6133dff2e2fa3.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1241,17 +1241,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_9b88dfb0607aeed190a1962a193d5594.setIcon(div_icon_8c440482cce5c5dab4e8c98d502f5306);
+                marker_143ae36b46ec1a5aa7c6133dff2e2fa3.setIcon(div_icon_876c351a905544de4fb621c2af5df81d);
             
     
-            var marker_22f1e9316260d5bfc8372c9c31bd6f88 = L.marker(
+            var marker_78f00bf89d556ba57f877eaffa7ff635 = L.marker(
                 [50.24, -119.29],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_e094d7e7ac32881d22e29e6ab213be19 = L.divIcon({
+            var div_icon_d671be518c03bfec5dd14098880d9f87 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e15kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Kelowna\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Kelowna\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e17kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1259,7 +1259,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_22f1e9316260d5bfc8372c9c31bd6f88.bindTooltip(
+            marker_78f00bf89d556ba57f877eaffa7ff635.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Kelowna<br>00Z: ✓ 15kt<800mb<br>12Z: ✓ 17kt<800mb</span>
                  </div>`,
@@ -1270,7 +1270,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_22f1e9316260d5bfc8372c9c31bd6f88.getElement();
+                    const element = marker_78f00bf89d556ba57f877eaffa7ff635.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1278,17 +1278,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_22f1e9316260d5bfc8372c9c31bd6f88.setIcon(div_icon_e094d7e7ac32881d22e29e6ab213be19);
+                marker_78f00bf89d556ba57f877eaffa7ff635.setIcon(div_icon_d671be518c03bfec5dd14098880d9f87);
             
     
-            var marker_998cffd07fe97bb35f116f2398881ee8 = L.marker(
+            var marker_a064e80008ecbf6c67e38e85d20e0b24 = L.marker(
                 [50.68, -127.37],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_459c31775043101e5fecaf0adde103f1 = L.divIcon({
+            var div_icon_57d2c50760e8c6b214343b2febb89908 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#ff7f0e;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eCAPE 3J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:purple;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eMU 3J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e41kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Port Hardy\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Port Hardy\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e31kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1296,7 +1296,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_998cffd07fe97bb35f116f2398881ee8.bindTooltip(
+            marker_a064e80008ecbf6c67e38e85d20e0b24.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Port Hardy<br>00Z: ✓ 41kt<800mb<br>12Z: ✓ 31kt<800mb TCU</span>
                  </div>`,
@@ -1307,7 +1307,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_998cffd07fe97bb35f116f2398881ee8.getElement();
+                    const element = marker_a064e80008ecbf6c67e38e85d20e0b24.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1315,17 +1315,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_998cffd07fe97bb35f116f2398881ee8.setIcon(div_icon_459c31775043101e5fecaf0adde103f1);
+                marker_a064e80008ecbf6c67e38e85d20e0b24.setIcon(div_icon_57d2c50760e8c6b214343b2febb89908);
             
     
-            var marker_e5641f04ef5ed07b7fb0e726067b8583 = L.marker(
+            var marker_af676926c65f529b9c232943580f9bff = L.marker(
                 [64.5, -165.43],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_2ef59774b4fb12bc4d5a8158380fc92f = L.divIcon({
+            var div_icon_ab253de5cda5df9b711b033b0de9b207 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Nome\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Nome\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1333,7 +1333,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_e5641f04ef5ed07b7fb0e726067b8583.bindTooltip(
+            marker_af676926c65f529b9c232943580f9bff.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Nome<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1344,7 +1344,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_e5641f04ef5ed07b7fb0e726067b8583.getElement();
+                    const element = marker_af676926c65f529b9c232943580f9bff.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1352,17 +1352,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_e5641f04ef5ed07b7fb0e726067b8583.setIcon(div_icon_2ef59774b4fb12bc4d5a8158380fc92f);
+                marker_af676926c65f529b9c232943580f9bff.setIcon(div_icon_ab253de5cda5df9b711b033b0de9b207);
             
     
-            var marker_6747db9fe5de591282b62b6875028171 = L.marker(
+            var marker_d7618574249d2fe4312a8596354966ce = L.marker(
                 [60.78, -161.8],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_52ca9fc98276e43fa4b67f56eabb5ecb = L.divIcon({
+            var div_icon_2b810fc0e9bb1018d4f5768b35372724 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Bethel\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Bethel\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1370,7 +1370,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_6747db9fe5de591282b62b6875028171.bindTooltip(
+            marker_d7618574249d2fe4312a8596354966ce.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Bethel<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1381,7 +1381,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_6747db9fe5de591282b62b6875028171.getElement();
+                    const element = marker_d7618574249d2fe4312a8596354966ce.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1389,17 +1389,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_6747db9fe5de591282b62b6875028171.setIcon(div_icon_52ca9fc98276e43fa4b67f56eabb5ecb);
+                marker_d7618574249d2fe4312a8596354966ce.setIcon(div_icon_2b810fc0e9bb1018d4f5768b35372724);
             
     
-            var marker_96aae2e371c39a72480f6e8d65d61cca = L.marker(
+            var marker_3bcd1480bb1b723c47d8692510090444 = L.marker(
                 [62.97, -155.62],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_3900982db546be0eb3cdae8270ce66a8 = L.divIcon({
+            var div_icon_e7ee172064a50e209cf3c5a06d9f4298 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027McGrath\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027McGrath\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1407,7 +1407,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_96aae2e371c39a72480f6e8d65d61cca.bindTooltip(
+            marker_3bcd1480bb1b723c47d8692510090444.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>McGrath<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1418,7 +1418,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_96aae2e371c39a72480f6e8d65d61cca.getElement();
+                    const element = marker_3bcd1480bb1b723c47d8692510090444.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1426,17 +1426,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_96aae2e371c39a72480f6e8d65d61cca.setIcon(div_icon_3900982db546be0eb3cdae8270ce66a8);
+                marker_3bcd1480bb1b723c47d8692510090444.setIcon(div_icon_e7ee172064a50e209cf3c5a06d9f4298);
             
     
-            var marker_1dc0fc0162b253966dadecbeac45a0df = L.marker(
+            var marker_cc992be870d072f35cb94fe1f2a7fa8e = L.marker(
                 [64.82, -147.87],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_fde93c50238eb1b1e0e86785f90ad7f8 = L.divIcon({
+            var div_icon_1ce9c63cf8148a7984d7f9abae128da9 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fairbanks\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fairbanks\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1444,7 +1444,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_1dc0fc0162b253966dadecbeac45a0df.bindTooltip(
+            marker_cc992be870d072f35cb94fe1f2a7fa8e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Fairbanks<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1455,7 +1455,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_1dc0fc0162b253966dadecbeac45a0df.getElement();
+                    const element = marker_cc992be870d072f35cb94fe1f2a7fa8e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1463,17 +1463,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_1dc0fc0162b253966dadecbeac45a0df.setIcon(div_icon_fde93c50238eb1b1e0e86785f90ad7f8);
+                marker_cc992be870d072f35cb94fe1f2a7fa8e.setIcon(div_icon_1ce9c63cf8148a7984d7f9abae128da9);
             
     
-            var marker_bd14147d675068557a8e9fa023e458a2 = L.marker(
+            var marker_19a594d8b6774cb94909b5758b17b1f5 = L.marker(
                 [61.17, -150.02],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_cc64055217b0cc5b4159945c82db6ecb = L.divIcon({
+            var div_icon_120cc05e53d9e0c02120c8f34621df62 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e18kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Anchorage\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Anchorage\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [92, 58],
   "iconAnchor": [79, 29],
@@ -1481,7 +1481,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_bd14147d675068557a8e9fa023e458a2.bindTooltip(
+            marker_19a594d8b6774cb94909b5758b17b1f5.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Anchorage<br>00Z: ✓ 18kt<800mb CB<br>12Z: ✗</span>
                  </div>`,
@@ -1492,7 +1492,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_bd14147d675068557a8e9fa023e458a2.getElement();
+                    const element = marker_19a594d8b6774cb94909b5758b17b1f5.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1500,17 +1500,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_bd14147d675068557a8e9fa023e458a2.setIcon(div_icon_cc64055217b0cc5b4159945c82db6ecb);
+                marker_19a594d8b6774cb94909b5758b17b1f5.setIcon(div_icon_120cc05e53d9e0c02120c8f34621df62);
             
     
-            var marker_893853d48f11b3ded272ddb31e820d41 = L.marker(
+            var marker_4d3deb5555442828270ec7010a9e36b1 = L.marker(
                 [58.68, -156.65],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_8591c181723aae9615038aa1f572c4a0 = L.divIcon({
+            var div_icon_5c4a979a39c6936ffd78e20695f0d2ed = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027King Salmon\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027King Salmon\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e40kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [92, 58],
   "iconAnchor": [13, 29],
@@ -1518,7 +1518,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_893853d48f11b3ded272ddb31e820d41.bindTooltip(
+            marker_4d3deb5555442828270ec7010a9e36b1.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>King Salmon<br>00Z: ✗<br>12Z: ✓ 40kt<800mb TCU</span>
                  </div>`,
@@ -1529,7 +1529,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_893853d48f11b3ded272ddb31e820d41.getElement();
+                    const element = marker_4d3deb5555442828270ec7010a9e36b1.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1537,17 +1537,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_893853d48f11b3ded272ddb31e820d41.setIcon(div_icon_8591c181723aae9615038aa1f572c4a0);
+                marker_4d3deb5555442828270ec7010a9e36b1.setIcon(div_icon_5c4a979a39c6936ffd78e20695f0d2ed);
             
     
-            var marker_a9f5b356bf9d9f0f2d55c21974e69fc8 = L.marker(
+            var marker_dea0107812188146334c669eb04ad943 = L.marker(
                 [55.2, -162.73],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_b3cb68b8d6a982d842316969dc6144df = L.divIcon({
+            var div_icon_92bd5ba69a6e0f17197d87c9a2977eee = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Cold Bay\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Cold Bay\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1555,7 +1555,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_a9f5b356bf9d9f0f2d55c21974e69fc8.bindTooltip(
+            marker_dea0107812188146334c669eb04ad943.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Cold Bay<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1566,7 +1566,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_a9f5b356bf9d9f0f2d55c21974e69fc8.getElement();
+                    const element = marker_dea0107812188146334c669eb04ad943.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1574,17 +1574,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_a9f5b356bf9d9f0f2d55c21974e69fc8.setIcon(div_icon_b3cb68b8d6a982d842316969dc6144df);
+                marker_dea0107812188146334c669eb04ad943.setIcon(div_icon_92bd5ba69a6e0f17197d87c9a2977eee);
             
     
-            var marker_572e604de29df56c43647e5f63af0c12 = L.marker(
+            var marker_4878304beea3f113cc0d7082c0eae11f = L.marker(
                 [57.75, -152.5],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_8974525debebf5dfe1020996a0138ff9 = L.divIcon({
+            var div_icon_e996d6c04bfd74a97c1bd92aac402b6c = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Kodiak\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Kodiak\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1592,7 +1592,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_572e604de29df56c43647e5f63af0c12.bindTooltip(
+            marker_4878304beea3f113cc0d7082c0eae11f.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Kodiak<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1603,7 +1603,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_572e604de29df56c43647e5f63af0c12.getElement();
+                    const element = marker_4878304beea3f113cc0d7082c0eae11f.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1611,17 +1611,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_572e604de29df56c43647e5f63af0c12.setIcon(div_icon_8974525debebf5dfe1020996a0138ff9);
+                marker_4878304beea3f113cc0d7082c0eae11f.setIcon(div_icon_e996d6c04bfd74a97c1bd92aac402b6c);
             
     
-            var marker_40464f2b5c9e00bdac695f82d7b50721 = L.marker(
+            var marker_00638bf7b95c5fed0d946a4763708321 = L.marker(
                 [55.03, -131.57],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_03ca9e38de26f707f22980ba0d829737 = L.divIcon({
+            var div_icon_5d9924677939a65d1187db4bede9d12f = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#ff7f0e;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eCAPE 9J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:purple;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eMU 9J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e10kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Annette Island\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Annette Island\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [92, 58],
   "iconAnchor": [79, 29],
@@ -1629,7 +1629,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_40464f2b5c9e00bdac695f82d7b50721.bindTooltip(
+            marker_00638bf7b95c5fed0d946a4763708321.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Annette Island<br>00Z: ✓ 10kt<800mb CB<br>12Z: ✗</span>
                  </div>`,
@@ -1640,7 +1640,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_40464f2b5c9e00bdac695f82d7b50721.getElement();
+                    const element = marker_00638bf7b95c5fed0d946a4763708321.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1648,17 +1648,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_40464f2b5c9e00bdac695f82d7b50721.setIcon(div_icon_03ca9e38de26f707f22980ba0d829737);
+                marker_00638bf7b95c5fed0d946a4763708321.setIcon(div_icon_5d9924677939a65d1187db4bede9d12f);
             
     
-            var marker_5d1e655f8dad48c8c680a0fbb1272c6b = L.marker(
+            var marker_82b4327393f20e938ba417c26a56edb1 = L.marker(
                 [59.52, -139.67],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_85a3b79cfbd14f7f5ffaa54f3fca1de2 = L.divIcon({
+            var div_icon_d76721d0d959875b502b709e1ca68f5c = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#d62728;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eCB\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:purple;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eMU 75J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e17kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Yakutat\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Yakutat\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e35kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1666,7 +1666,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_5d1e655f8dad48c8c680a0fbb1272c6b.bindTooltip(
+            marker_82b4327393f20e938ba417c26a56edb1.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Yakutat<br>00Z: ✓ 17kt<800mb CB<br>12Z: ✓ 35kt<800mb</span>
                  </div>`,
@@ -1677,7 +1677,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_5d1e655f8dad48c8c680a0fbb1272c6b.getElement();
+                    const element = marker_82b4327393f20e938ba417c26a56edb1.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1685,17 +1685,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_5d1e655f8dad48c8c680a0fbb1272c6b.setIcon(div_icon_85a3b79cfbd14f7f5ffaa54f3fca1de2);
+                marker_82b4327393f20e938ba417c26a56edb1.setIcon(div_icon_d76721d0d959875b502b709e1ca68f5c);
             
     
-            var marker_c8de438982715b81e7649d91dfff1a6e = L.marker(
+            var marker_8638242152c17f2e431c2f810590c110 = L.marker(
                 [44.91, -123.01],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_c390eeb1fd4ec2e57900910ccfc8822d = L.divIcon({
+            var div_icon_3a4c55328957946cdc551ceabe2e43be = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#ff7f0e;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eCAPE 0J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:purple;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eMU 0J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e5kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Salem\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Salem\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:#ff7f0e;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eCAPE 0J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e30kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1703,7 +1703,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_c8de438982715b81e7649d91dfff1a6e.bindTooltip(
+            marker_8638242152c17f2e431c2f810590c110.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Salem<br>00Z: ✓ 5kt<800mb<br>12Z: ✓ 30kt<800mb</span>
                  </div>`,
@@ -1714,7 +1714,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_c8de438982715b81e7649d91dfff1a6e.getElement();
+                    const element = marker_8638242152c17f2e431c2f810590c110.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1722,17 +1722,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_c8de438982715b81e7649d91dfff1a6e.setIcon(div_icon_c390eeb1fd4ec2e57900910ccfc8822d);
+                marker_8638242152c17f2e431c2f810590c110.setIcon(div_icon_3a4c55328957946cdc551ceabe2e43be);
             
     
-            var marker_2e71154324bd68b81b66494e30b0f8d7 = L.marker(
+            var marker_f206e24318dbd917867cb8b44a02025d = L.marker(
                 [47.95, -124.55],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_e19f50a464b4f701520bdd42aa783777 = L.divIcon({
+            var div_icon_77607f28d9466bfc25af2a12d7ba3638 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e32kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Quillayute\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Quillayute\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-start;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:white;\n            background:#ff7f0e;border-radius:3px;padding:1px 4px;\n            text-align:center;white-space:nowrap;\"\u003eTCU\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e32kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 12Z\u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n    ",
   "iconSize": [158, 58],
   "iconAnchor": [79, 29],
@@ -1740,7 +1740,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_2e71154324bd68b81b66494e30b0f8d7.bindTooltip(
+            marker_f206e24318dbd917867cb8b44a02025d.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Quillayute WA<br>00Z: ✓ 32kt<800mb TCU<br>12Z: ✓ 32kt<800mb TCU</span>
                  </div>`,
@@ -1751,7 +1751,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_2e71154324bd68b81b66494e30b0f8d7.getElement();
+                    const element = marker_f206e24318dbd917867cb8b44a02025d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1759,17 +1759,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_2e71154324bd68b81b66494e30b0f8d7.setIcon(div_icon_e19f50a464b4f701520bdd42aa783777);
+                marker_f206e24318dbd917867cb8b44a02025d.setIcon(div_icon_77607f28d9466bfc25af2a12d7ba3638);
             
     
-            var marker_93b628167ee51f60009fa5d94face674 = L.marker(
+            var marker_cde49e3d0bcf27ab6457c139e07876dd = L.marker(
                 [40.77, -111.97],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_bf46929593c0fc4858997c39ad67d172 = L.divIcon({
+            var div_icon_b56e48c2979836245f2c6a2f7f7eb1d7 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Salt Lake City UT\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Salt Lake City UT\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1777,7 +1777,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_93b628167ee51f60009fa5d94face674.bindTooltip(
+            marker_cde49e3d0bcf27ab6457c139e07876dd.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Salt Lake City UT<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1788,7 +1788,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_93b628167ee51f60009fa5d94face674.getElement();
+                    const element = marker_cde49e3d0bcf27ab6457c139e07876dd.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1796,17 +1796,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_93b628167ee51f60009fa5d94face674.setIcon(div_icon_bf46929593c0fc4858997c39ad67d172);
+                marker_cde49e3d0bcf27ab6457c139e07876dd.setIcon(div_icon_b56e48c2979836245f2c6a2f7f7eb1d7);
             
     
-            var marker_18031c9dfcd3748dcb3a41999a1966e9 = L.marker(
+            var marker_ec870db1dac7b9b846299134de620f8d = L.marker(
                 [43.57, -116.22],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_f7174ec5e470978989e3314a022531c7 = L.divIcon({
+            var div_icon_59d6fa2b9759fc113b202eaaf3c42c61 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Boise ID\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Boise ID\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1814,7 +1814,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_18031c9dfcd3748dcb3a41999a1966e9.bindTooltip(
+            marker_ec870db1dac7b9b846299134de620f8d.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Boise ID<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1825,7 +1825,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_18031c9dfcd3748dcb3a41999a1966e9.getElement();
+                    const element = marker_ec870db1dac7b9b846299134de620f8d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1833,17 +1833,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_18031c9dfcd3748dcb3a41999a1966e9.setIcon(div_icon_f7174ec5e470978989e3314a022531c7);
+                marker_ec870db1dac7b9b846299134de620f8d.setIcon(div_icon_59d6fa2b9759fc113b202eaaf3c42c61);
             
     
-            var marker_31099a6ec5f9dc159fe24af4fbffaced = L.marker(
+            var marker_02f01306d8320a102896dc2755054c96 = L.marker(
                 [40.87, -115.73],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_3a0c86a09829b1e6abfee27113b62626 = L.divIcon({
+            var div_icon_2cf98e3b02c154a395a2d192b806daa2 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Elko NV\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Elko NV\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1851,7 +1851,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_31099a6ec5f9dc159fe24af4fbffaced.bindTooltip(
+            marker_02f01306d8320a102896dc2755054c96.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Elko NV<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1862,7 +1862,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_31099a6ec5f9dc159fe24af4fbffaced.getElement();
+                    const element = marker_02f01306d8320a102896dc2755054c96.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1870,17 +1870,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_31099a6ec5f9dc159fe24af4fbffaced.setIcon(div_icon_3a0c86a09829b1e6abfee27113b62626);
+                marker_02f01306d8320a102896dc2755054c96.setIcon(div_icon_2cf98e3b02c154a395a2d192b806daa2);
             
     
-            var marker_4883929754104c21e2384b50391fa68b = L.marker(
+            var marker_4edee44531dbc55f2f5f6f98f3d007ae = L.marker(
                 [37.73, -122.22],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_9ddc88b82bbe8ee913ad6b5786e0d7f3 = L.divIcon({
+            var div_icon_a77c0a81f65fa0303e2ae64189b4e3ee = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Oakland CA\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Oakland CA\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1888,7 +1888,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_4883929754104c21e2384b50391fa68b.bindTooltip(
+            marker_4edee44531dbc55f2f5f6f98f3d007ae.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Oakland CA<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1899,7 +1899,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_4883929754104c21e2384b50391fa68b.getElement();
+                    const element = marker_4edee44531dbc55f2f5f6f98f3d007ae.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1907,17 +1907,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_4883929754104c21e2384b50391fa68b.setIcon(div_icon_9ddc88b82bbe8ee913ad6b5786e0d7f3);
+                marker_4edee44531dbc55f2f5f6f98f3d007ae.setIcon(div_icon_a77c0a81f65fa0303e2ae64189b4e3ee);
             
     
-            var marker_2326331c4eacc37fc97ce4fe4ba3b513 = L.marker(
+            var marker_39a80ac60276aaf3d5f25aaac651b538 = L.marker(
                 [42.37, -122.87],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_f4bb9fd04b861d7c904908f8adbaca4a = L.divIcon({
+            var div_icon_cebd943ceba186a5bae17cbc6ddf2ee9 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Medford OR\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Medford OR\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1925,7 +1925,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_2326331c4eacc37fc97ce4fe4ba3b513.bindTooltip(
+            marker_39a80ac60276aaf3d5f25aaac651b538.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Medford OR<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -1936,7 +1936,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_2326331c4eacc37fc97ce4fe4ba3b513.getElement();
+                    const element = marker_39a80ac60276aaf3d5f25aaac651b538.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1944,17 +1944,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_2326331c4eacc37fc97ce4fe4ba3b513.setIcon(div_icon_f4bb9fd04b861d7c904908f8adbaca4a);
+                marker_39a80ac60276aaf3d5f25aaac651b538.setIcon(div_icon_cebd943ceba186a5bae17cbc6ddf2ee9);
             
     
-            var marker_ba101421d1d12fe8a8c4623d6ee17c75 = L.marker(
+            var marker_6b9c566e29bd9c8d5f3a3bd67022e1d6 = L.marker(
                 [48.21, -106.62],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_4df390d59c848b11d3817fcb42b14d63 = L.divIcon({
+            var div_icon_a90e814a9e9d43c98df3855cae70744b = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \u003cdiv style=\"display:flex;flex-direction:column;align-items:flex-end;gap:1px;\"\u003e\n            \u003cdiv style=\"font-size:11px;font-weight:bold;color:purple;\n                background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n                text-align:center;white-space:nowrap;\"\u003eMU 0J\u003c/div\u003e\u003cdiv style=\"font-size:11px;font-weight:bold;color:#222;\n            background:rgba(255,255,255,0.85);border-radius:3px;padding:1px 3px;\n            text-align:center;white-space:nowrap;\"\u003e21kt\u003c/div\u003e\u003cdiv style=\"font-size:9px;color:#555;\n            white-space:nowrap;text-align:center;\"\u003e2026-12-03 00Z\u003c/div\u003e\n        \u003c/div\u003e\n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#2ca02c\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Glasgow\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Glasgow\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [92, 58],
   "iconAnchor": [79, 29],
@@ -1962,7 +1962,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_ba101421d1d12fe8a8c4623d6ee17c75.bindTooltip(
+            marker_6b9c566e29bd9c8d5f3a3bd67022e1d6.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Glasgow MT<br>00Z: ✓ 21kt<800mb<br>12Z: ✗</span>
                  </div>`,
@@ -1973,7 +1973,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_ba101421d1d12fe8a8c4623d6ee17c75.getElement();
+                    const element = marker_6b9c566e29bd9c8d5f3a3bd67022e1d6.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1981,17 +1981,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_ba101421d1d12fe8a8c4623d6ee17c75.setIcon(div_icon_4df390d59c848b11d3817fcb42b14d63);
+                marker_6b9c566e29bd9c8d5f3a3bd67022e1d6.setIcon(div_icon_a90e814a9e9d43c98df3855cae70744b);
             
     
-            var marker_d61a075615a110077986d8be12e8e922 = L.marker(
+            var marker_bc69473da9af7f1ef0644167fb953f1d = L.marker(
                 [43.07, -108.48],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_a547d5ba4725a2db9aead53fa7688881 = L.divIcon({
+            var div_icon_a7bba8e6fb9c7c26ac019cb86abe8c37 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Riverton WY\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Riverton WY\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -1999,7 +1999,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_d61a075615a110077986d8be12e8e922.bindTooltip(
+            marker_bc69473da9af7f1ef0644167fb953f1d.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Riverton WY<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2010,7 +2010,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_d61a075615a110077986d8be12e8e922.getElement();
+                    const element = marker_bc69473da9af7f1ef0644167fb953f1d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2018,17 +2018,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_d61a075615a110077986d8be12e8e922.setIcon(div_icon_a547d5ba4725a2db9aead53fa7688881);
+                marker_bc69473da9af7f1ef0644167fb953f1d.setIcon(div_icon_a7bba8e6fb9c7c26ac019cb86abe8c37);
             
     
-            var marker_90e38a87a798437eb1003b90e03de284 = L.marker(
+            var marker_6c793ca1f4f825069cff191cce18424c = L.marker(
                 [39.12, -108.53],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_0517a315b2efd9324e34bfa47e570512 = L.divIcon({
+            var div_icon_5ab9cfd417ada4e1f7e422912b5bea1c = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Grand Junction CO\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Grand Junction CO\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2036,7 +2036,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_90e38a87a798437eb1003b90e03de284.bindTooltip(
+            marker_6c793ca1f4f825069cff191cce18424c.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Grand Junction CO<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2047,7 +2047,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_90e38a87a798437eb1003b90e03de284.getElement();
+                    const element = marker_6c793ca1f4f825069cff191cce18424c.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2055,17 +2055,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_90e38a87a798437eb1003b90e03de284.setIcon(div_icon_0517a315b2efd9324e34bfa47e570512);
+                marker_6c793ca1f4f825069cff191cce18424c.setIcon(div_icon_5ab9cfd417ada4e1f7e422912b5bea1c);
             
     
-            var marker_f9fc1f96a24fb3a26a5006ba446841eb = L.marker(
+            var marker_6a9d8945876ff26f9fdedb2bac020f6c = L.marker(
                 [35.23, -111.82],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_56297e23983e98eb8c6132d2f73eadc2 = L.divIcon({
+            var div_icon_c7c1276665ddb66076f58e501e422b60 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Flagstaff AZ\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Flagstaff AZ\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2073,7 +2073,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_f9fc1f96a24fb3a26a5006ba446841eb.bindTooltip(
+            marker_6a9d8945876ff26f9fdedb2bac020f6c.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Flagstaff AZ<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2084,7 +2084,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_f9fc1f96a24fb3a26a5006ba446841eb.getElement();
+                    const element = marker_6a9d8945876ff26f9fdedb2bac020f6c.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2092,17 +2092,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_f9fc1f96a24fb3a26a5006ba446841eb.setIcon(div_icon_56297e23983e98eb8c6132d2f73eadc2);
+                marker_6a9d8945876ff26f9fdedb2bac020f6c.setIcon(div_icon_c7c1276665ddb66076f58e501e422b60);
             
     
-            var marker_20d51f078bedf75a458bef6067e4b538 = L.marker(
+            var marker_cda4209141922055bd5e618999ffa99d = L.marker(
                 [36.08, -115.17],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_9ad46f5aee4dc7af0b1223611bceeafa = L.divIcon({
+            var div_icon_5b32fc317352ec24041c2ad348bc8d4d = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Las Vegas NV\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Las Vegas NV\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2110,7 +2110,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_20d51f078bedf75a458bef6067e4b538.bindTooltip(
+            marker_cda4209141922055bd5e618999ffa99d.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Las Vegas NV<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2121,7 +2121,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_20d51f078bedf75a458bef6067e4b538.getElement();
+                    const element = marker_cda4209141922055bd5e618999ffa99d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2129,17 +2129,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_20d51f078bedf75a458bef6067e4b538.setIcon(div_icon_9ad46f5aee4dc7af0b1223611bceeafa);
+                marker_cda4209141922055bd5e618999ffa99d.setIcon(div_icon_5b32fc317352ec24041c2ad348bc8d4d);
             
     
-            var marker_05e3c36fdae0500e13f333f4cdde4dc7 = L.marker(
+            var marker_6785528a18fae70be0b56922c5b6231f = L.marker(
                 [35.05, -106.62],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_fceba73cb7b9c1dba85237b29f889f23 = L.divIcon({
+            var div_icon_bfecc0b5ae634350a6d17f3db41170c0 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Albuquerque NM\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Albuquerque NM\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2147,7 +2147,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_05e3c36fdae0500e13f333f4cdde4dc7.bindTooltip(
+            marker_6785528a18fae70be0b56922c5b6231f.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Albuquerque NM<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2158,7 +2158,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_05e3c36fdae0500e13f333f4cdde4dc7.getElement();
+                    const element = marker_6785528a18fae70be0b56922c5b6231f.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2166,17 +2166,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_05e3c36fdae0500e13f333f4cdde4dc7.setIcon(div_icon_fceba73cb7b9c1dba85237b29f889f23);
+                marker_6785528a18fae70be0b56922c5b6231f.setIcon(div_icon_bfecc0b5ae634350a6d17f3db41170c0);
             
     
-            var marker_216c734f1b08a934430b0b9c2454e4fa = L.marker(
+            var marker_5ed2f2bf53d49e52236090d0a0ae77f0 = L.marker(
                 [46.77, -100.75],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_61609c63913081de0934628f309182cc = L.divIcon({
+            var div_icon_2ec524b7bb5ce7729da92b53a92a0b7b = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Bismarck ND\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Bismarck ND\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2184,7 +2184,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_216c734f1b08a934430b0b9c2454e4fa.bindTooltip(
+            marker_5ed2f2bf53d49e52236090d0a0ae77f0.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Bismarck ND<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2195,7 +2195,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_216c734f1b08a934430b0b9c2454e4fa.getElement();
+                    const element = marker_5ed2f2bf53d49e52236090d0a0ae77f0.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2203,17 +2203,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_216c734f1b08a934430b0b9c2454e4fa.setIcon(div_icon_61609c63913081de0934628f309182cc);
+                marker_5ed2f2bf53d49e52236090d0a0ae77f0.setIcon(div_icon_2ec524b7bb5ce7729da92b53a92a0b7b);
             
     
-            var marker_4910cd0902673c62fdea229c17b1e798 = L.marker(
+            var marker_f2e967bd563734f51244f25147ab3d35 = L.marker(
                 [45.45, -98.42],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_9df41667068fac50cfa0ff7982c01f5d = L.divIcon({
+            var div_icon_04a67f76f4c3855e62da2110bd87839c = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Aberdeen SD\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Aberdeen SD\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2221,7 +2221,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_4910cd0902673c62fdea229c17b1e798.bindTooltip(
+            marker_f2e967bd563734f51244f25147ab3d35.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Aberdeen SD<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2232,7 +2232,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_4910cd0902673c62fdea229c17b1e798.getElement();
+                    const element = marker_f2e967bd563734f51244f25147ab3d35.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2240,17 +2240,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_4910cd0902673c62fdea229c17b1e798.setIcon(div_icon_9df41667068fac50cfa0ff7982c01f5d);
+                marker_f2e967bd563734f51244f25147ab3d35.setIcon(div_icon_04a67f76f4c3855e62da2110bd87839c);
             
     
-            var marker_87a68f1a95387eea1ce663804692f0a5 = L.marker(
+            var marker_6c0061d0af511d1518b30d148960886e = L.marker(
                 [44.07, -103.22],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_eb4f3babd32aa0114bfbb93eaf0fb126 = L.divIcon({
+            var div_icon_03b24fe5149acb87c774078df62e7121 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Rapid City SD\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Rapid City SD\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2258,7 +2258,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_87a68f1a95387eea1ce663804692f0a5.bindTooltip(
+            marker_6c0061d0af511d1518b30d148960886e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Rapid City SD<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2269,7 +2269,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_87a68f1a95387eea1ce663804692f0a5.getElement();
+                    const element = marker_6c0061d0af511d1518b30d148960886e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2277,17 +2277,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_87a68f1a95387eea1ce663804692f0a5.setIcon(div_icon_eb4f3babd32aa0114bfbb93eaf0fb126);
+                marker_6c0061d0af511d1518b30d148960886e.setIcon(div_icon_03b24fe5149acb87c774078df62e7121);
             
     
-            var marker_876c1d720f1a10823e93a8ae6bd30e82 = L.marker(
+            var marker_ade8050c934c2c4ead1c11dcadcaeb7f = L.marker(
                 [37.77, -99.97],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_43718de8a662d2f3185553da7fb729a7 = L.divIcon({
+            var div_icon_b82c874804aa53196ebf2d3662a7d1e0 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Dodge City KS\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Dodge City KS\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2295,7 +2295,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_876c1d720f1a10823e93a8ae6bd30e82.bindTooltip(
+            marker_ade8050c934c2c4ead1c11dcadcaeb7f.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Dodge City KS<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2306,7 +2306,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_876c1d720f1a10823e93a8ae6bd30e82.getElement();
+                    const element = marker_ade8050c934c2c4ead1c11dcadcaeb7f.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2314,17 +2314,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_876c1d720f1a10823e93a8ae6bd30e82.setIcon(div_icon_43718de8a662d2f3185553da7fb729a7);
+                marker_ade8050c934c2c4ead1c11dcadcaeb7f.setIcon(div_icon_b82c874804aa53196ebf2d3662a7d1e0);
             
     
-            var marker_217a46d5077e9c51633dbd740c523248 = L.marker(
+            var marker_b03b80a2b22db84c76c9da67275c263d = L.marker(
                 [39.07, -95.63],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_ae9252cd0c864ffa25afe9c081af162f = L.divIcon({
+            var div_icon_843575be3740d6005e5ed864b5394f69 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Topeka KS\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Topeka KS\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2332,7 +2332,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_217a46d5077e9c51633dbd740c523248.bindTooltip(
+            marker_b03b80a2b22db84c76c9da67275c263d.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Topeka KS<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2343,7 +2343,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_217a46d5077e9c51633dbd740c523248.getElement();
+                    const element = marker_b03b80a2b22db84c76c9da67275c263d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2351,17 +2351,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_217a46d5077e9c51633dbd740c523248.setIcon(div_icon_ae9252cd0c864ffa25afe9c081af162f);
+                marker_b03b80a2b22db84c76c9da67275c263d.setIcon(div_icon_843575be3740d6005e5ed864b5394f69);
             
     
-            var marker_9aa377bce9be2d3d0e978c5a12ca9d41 = L.marker(
+            var marker_8013597998195304de22905efc4dcda5 = L.marker(
                 [35.22, -101.72],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_b83e3aa0c7cab7a8420dc93302b1cb1d = L.divIcon({
+            var div_icon_0e67d7b5edff74ea45fcb7acc7257ce5 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Amarillo TX\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Amarillo TX\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2369,7 +2369,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_9aa377bce9be2d3d0e978c5a12ca9d41.bindTooltip(
+            marker_8013597998195304de22905efc4dcda5.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Amarillo TX<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2380,7 +2380,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_9aa377bce9be2d3d0e978c5a12ca9d41.getElement();
+                    const element = marker_8013597998195304de22905efc4dcda5.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2388,17 +2388,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_9aa377bce9be2d3d0e978c5a12ca9d41.setIcon(div_icon_b83e3aa0c7cab7a8420dc93302b1cb1d);
+                marker_8013597998195304de22905efc4dcda5.setIcon(div_icon_0e67d7b5edff74ea45fcb7acc7257ce5);
             
     
-            var marker_e00fd8f063cb3893396c86d2579b1e74 = L.marker(
+            var marker_189afd43aa8672d61f6f78d74593cb35 = L.marker(
                 [35.18, -97.43],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_1108750c88e7f03d0b3270ef542cf2ae = L.divIcon({
+            var div_icon_51fac4b53c30e9d13e8e8c3e98ced31b = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Norman OK\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Norman OK\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2406,7 +2406,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_e00fd8f063cb3893396c86d2579b1e74.bindTooltip(
+            marker_189afd43aa8672d61f6f78d74593cb35.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Norman OK<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2417,7 +2417,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_e00fd8f063cb3893396c86d2579b1e74.getElement();
+                    const element = marker_189afd43aa8672d61f6f78d74593cb35.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2425,17 +2425,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_e00fd8f063cb3893396c86d2579b1e74.setIcon(div_icon_1108750c88e7f03d0b3270ef542cf2ae);
+                marker_189afd43aa8672d61f6f78d74593cb35.setIcon(div_icon_51fac4b53c30e9d13e8e8c3e98ced31b);
             
     
-            var marker_6dd2cbccb8944ff498e3d678e1f7db18 = L.marker(
+            var marker_8837aa819f65eb10a55637191af2aa57 = L.marker(
                 [31.95, -102.18],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_77a5f7e4ce1cc80e8c91f69146bc535b = L.divIcon({
+            var div_icon_86ec4b6aa5dbec4cbfd832e98f02fa14 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Midland TX\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Midland TX\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2443,7 +2443,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_6dd2cbccb8944ff498e3d678e1f7db18.bindTooltip(
+            marker_8837aa819f65eb10a55637191af2aa57.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Midland TX<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2454,7 +2454,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_6dd2cbccb8944ff498e3d678e1f7db18.getElement();
+                    const element = marker_8837aa819f65eb10a55637191af2aa57.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2462,17 +2462,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_6dd2cbccb8944ff498e3d678e1f7db18.setIcon(div_icon_77a5f7e4ce1cc80e8c91f69146bc535b);
+                marker_8837aa819f65eb10a55637191af2aa57.setIcon(div_icon_86ec4b6aa5dbec4cbfd832e98f02fa14);
             
     
-            var marker_551dbe0e886c253ef3bcc4b1edd9c5bf = L.marker(
+            var marker_e28c1f61935ef11cc835e2d8839aba03 = L.marker(
                 [32.84, -97.3],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_4cb73995447a1bf3ba4c426699181738 = L.divIcon({
+            var div_icon_00f8d2e8c15a751a60e57da8dbfb0aad = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fort Worth TX\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Fort Worth TX\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2480,7 +2480,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_551dbe0e886c253ef3bcc4b1edd9c5bf.bindTooltip(
+            marker_e28c1f61935ef11cc835e2d8839aba03.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Fort Worth TX<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2491,7 +2491,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_551dbe0e886c253ef3bcc4b1edd9c5bf.getElement();
+                    const element = marker_e28c1f61935ef11cc835e2d8839aba03.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2499,17 +2499,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_551dbe0e886c253ef3bcc4b1edd9c5bf.setIcon(div_icon_4cb73995447a1bf3ba4c426699181738);
+                marker_e28c1f61935ef11cc835e2d8839aba03.setIcon(div_icon_00f8d2e8c15a751a60e57da8dbfb0aad);
             
     
-            var marker_14c621c751f4e6ffb5585bfe47ae54ef = L.marker(
+            var marker_d5bac22afea1a144b18f1a1110d1c211 = L.marker(
                 [29.37, -100.92],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_31ce8b26a8c5ab016aa68fbe67be26ce = L.divIcon({
+            var div_icon_d92620285822c020f1fa8fed9733201c = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Del Rio TX\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Del Rio TX\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2517,7 +2517,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_14c621c751f4e6ffb5585bfe47ae54ef.bindTooltip(
+            marker_d5bac22afea1a144b18f1a1110d1c211.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Del Rio TX<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2528,7 +2528,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_14c621c751f4e6ffb5585bfe47ae54ef.getElement();
+                    const element = marker_d5bac22afea1a144b18f1a1110d1c211.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2536,17 +2536,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_14c621c751f4e6ffb5585bfe47ae54ef.setIcon(div_icon_31ce8b26a8c5ab016aa68fbe67be26ce);
+                marker_d5bac22afea1a144b18f1a1110d1c211.setIcon(div_icon_d92620285822c020f1fa8fed9733201c);
             
     
-            var marker_72516eaeeee85687d4c9f6d88be8a0cf = L.marker(
+            var marker_9858e6c31768f5160f0f7da6a4c9ee14 = L.marker(
                 [27.77, -97.5],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_48d68a2f1bfbfef09f818a2faebb36f6 = L.divIcon({
+            var div_icon_20c57f0133e566bf2891f24591d8b91b = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Corpus Christi TX\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Corpus Christi TX\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2554,7 +2554,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_72516eaeeee85687d4c9f6d88be8a0cf.bindTooltip(
+            marker_9858e6c31768f5160f0f7da6a4c9ee14.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Corpus Christi TX<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2565,7 +2565,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_72516eaeeee85687d4c9f6d88be8a0cf.getElement();
+                    const element = marker_9858e6c31768f5160f0f7da6a4c9ee14.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2573,17 +2573,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_72516eaeeee85687d4c9f6d88be8a0cf.setIcon(div_icon_48d68a2f1bfbfef09f818a2faebb36f6);
+                marker_9858e6c31768f5160f0f7da6a4c9ee14.setIcon(div_icon_20c57f0133e566bf2891f24591d8b91b);
             
     
-            var marker_834c6aef761158f1ad0aaaa1c9d46351 = L.marker(
+            var marker_d8cc403f78dcb733f3239043776a462c = L.marker(
                 [48.57, -93.38],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_0feb5a7e16363f26605b26fa72f2578b = L.divIcon({
+            var div_icon_b38c2286609f842bd6d7436f7770c519 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027International Falls MN\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027International Falls MN\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2591,7 +2591,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_834c6aef761158f1ad0aaaa1c9d46351.bindTooltip(
+            marker_d8cc403f78dcb733f3239043776a462c.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>International Falls MN<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2602,7 +2602,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_834c6aef761158f1ad0aaaa1c9d46351.getElement();
+                    const element = marker_d8cc403f78dcb733f3239043776a462c.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2610,17 +2610,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_834c6aef761158f1ad0aaaa1c9d46351.setIcon(div_icon_0feb5a7e16363f26605b26fa72f2578b);
+                marker_d8cc403f78dcb733f3239043776a462c.setIcon(div_icon_b38c2286609f842bd6d7436f7770c519);
             
     
-            var marker_d3e73931026783d4e9894b002479cf28 = L.marker(
+            var marker_80d8068fb50e3ced2f116dbebb4e2e13 = L.marker(
                 [44.85, -93.57],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_d2174137d862df37ccfd12101a279273 = L.divIcon({
+            var div_icon_fe1d6e811ea317988afa1b63db2d4e6e = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Minneapolis MN\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Minneapolis MN\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2628,7 +2628,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_d3e73931026783d4e9894b002479cf28.bindTooltip(
+            marker_80d8068fb50e3ced2f116dbebb4e2e13.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Minneapolis MN<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2639,7 +2639,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_d3e73931026783d4e9894b002479cf28.getElement();
+                    const element = marker_80d8068fb50e3ced2f116dbebb4e2e13.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2647,17 +2647,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_d3e73931026783d4e9894b002479cf28.setIcon(div_icon_d2174137d862df37ccfd12101a279273);
+                marker_80d8068fb50e3ced2f116dbebb4e2e13.setIcon(div_icon_fe1d6e811ea317988afa1b63db2d4e6e);
             
     
-            var marker_2520efef38e0e37833a169476cb28a32 = L.marker(
+            var marker_b8300a55fc1730ab73331b21891b0004 = L.marker(
                 [41.13, -100.68],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_c03eab65131566b458515aca64b6db3d = L.divIcon({
+            var div_icon_249b7cecec7b85f5e554b5e4a28133ec = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027North Platte NE\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027North Platte NE\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2665,7 +2665,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_2520efef38e0e37833a169476cb28a32.bindTooltip(
+            marker_b8300a55fc1730ab73331b21891b0004.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>North Platte NE<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2676,7 +2676,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_2520efef38e0e37833a169476cb28a32.getElement();
+                    const element = marker_b8300a55fc1730ab73331b21891b0004.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2684,17 +2684,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_2520efef38e0e37833a169476cb28a32.setIcon(div_icon_c03eab65131566b458515aca64b6db3d);
+                marker_b8300a55fc1730ab73331b21891b0004.setIcon(div_icon_249b7cecec7b85f5e554b5e4a28133ec);
             
     
-            var marker_ba622afdb1f4612481e965e394e238bf = L.marker(
+            var marker_82f73e434f3a3a7189b6dd364fb4215c = L.marker(
                 [40.15, -89.33],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_3cc4e6b77c3876006229c60f3a701f60 = L.divIcon({
+            var div_icon_f755f3651d54512500bdd75b03326796 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Lincoln IL\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Lincoln IL\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2702,7 +2702,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_ba622afdb1f4612481e965e394e238bf.bindTooltip(
+            marker_82f73e434f3a3a7189b6dd364fb4215c.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Lincoln IL<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2713,7 +2713,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_ba622afdb1f4612481e965e394e238bf.getElement();
+                    const element = marker_82f73e434f3a3a7189b6dd364fb4215c.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2721,17 +2721,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_ba622afdb1f4612481e965e394e238bf.setIcon(div_icon_3cc4e6b77c3876006229c60f3a701f60);
+                marker_82f73e434f3a3a7189b6dd364fb4215c.setIcon(div_icon_f755f3651d54512500bdd75b03326796);
             
     
-            var marker_94fea77174ad2604ec5101fbae5a99d5 = L.marker(
+            var marker_a4a2b3da026322fc01c94bc3a02efe87 = L.marker(
                 [41.62, -90.58],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_13717d6f86cd2749259b629a3679986a = L.divIcon({
+            var div_icon_88fcade02d0c4ac6505300d5ab184cae = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Davenport IA\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Davenport IA\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2739,7 +2739,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_94fea77174ad2604ec5101fbae5a99d5.bindTooltip(
+            marker_a4a2b3da026322fc01c94bc3a02efe87.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Davenport IA<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2750,7 +2750,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_94fea77174ad2604ec5101fbae5a99d5.getElement();
+                    const element = marker_a4a2b3da026322fc01c94bc3a02efe87.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2758,17 +2758,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_94fea77174ad2604ec5101fbae5a99d5.setIcon(div_icon_13717d6f86cd2749259b629a3679986a);
+                marker_a4a2b3da026322fc01c94bc3a02efe87.setIcon(div_icon_88fcade02d0c4ac6505300d5ab184cae);
             
     
-            var marker_320298fa492841f9576dd802ba57ae99 = L.marker(
+            var marker_e59fb154b57c6e4bd083abc2cd1a6027 = L.marker(
                 [37.23, -93.38],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_eb4ec7ffc77cadf928862bb5e8e67061 = L.divIcon({
+            var div_icon_e4069c9b3c8d3e07e04161ad91894d5d = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Springfield MO\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Springfield MO\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2776,7 +2776,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_320298fa492841f9576dd802ba57ae99.bindTooltip(
+            marker_e59fb154b57c6e4bd083abc2cd1a6027.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Springfield MO<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2787,7 +2787,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_320298fa492841f9576dd802ba57ae99.getElement();
+                    const element = marker_e59fb154b57c6e4bd083abc2cd1a6027.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2795,17 +2795,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_320298fa492841f9576dd802ba57ae99.setIcon(div_icon_eb4ec7ffc77cadf928862bb5e8e67061);
+                marker_e59fb154b57c6e4bd083abc2cd1a6027.setIcon(div_icon_e4069c9b3c8d3e07e04161ad91894d5d);
             
     
-            var marker_cd2e0b2572024adcd804dc773b0f2c95 = L.marker(
+            var marker_2917e4bf7441bb1699bc295e92737151 = L.marker(
                 [42.93, -78.73],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_bf8a2f4eb9f26475438e8205e095765b = L.divIcon({
+            var div_icon_007a85210a5d586b382c02d2a91d4f37 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Buffalo NY\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Buffalo NY\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2813,7 +2813,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_cd2e0b2572024adcd804dc773b0f2c95.bindTooltip(
+            marker_2917e4bf7441bb1699bc295e92737151.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Buffalo NY<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2824,7 +2824,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_cd2e0b2572024adcd804dc773b0f2c95.getElement();
+                    const element = marker_2917e4bf7441bb1699bc295e92737151.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2832,17 +2832,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_cd2e0b2572024adcd804dc773b0f2c95.setIcon(div_icon_bf8a2f4eb9f26475438e8205e095765b);
+                marker_2917e4bf7441bb1699bc295e92737151.setIcon(div_icon_007a85210a5d586b382c02d2a91d4f37);
             
     
-            var marker_3dcdd8fddb092de3d4ca39d5f928066c = L.marker(
+            var marker_b94a352e4adaea8606eae73275814c7e = L.marker(
                 [43.9, -70.25],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_30ac4b7a9da742d571730bc30484f3b1 = L.divIcon({
+            var div_icon_cb6f5b68864038af8f40819eb2b411e5 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Gray ME\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Gray ME\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2850,7 +2850,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_3dcdd8fddb092de3d4ca39d5f928066c.bindTooltip(
+            marker_b94a352e4adaea8606eae73275814c7e.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Gray ME<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2861,7 +2861,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_3dcdd8fddb092de3d4ca39d5f928066c.getElement();
+                    const element = marker_b94a352e4adaea8606eae73275814c7e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2869,17 +2869,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_3dcdd8fddb092de3d4ca39d5f928066c.setIcon(div_icon_30ac4b7a9da742d571730bc30484f3b1);
+                marker_b94a352e4adaea8606eae73275814c7e.setIcon(div_icon_cb6f5b68864038af8f40819eb2b411e5);
             
     
-            var marker_5ce4618efc105c344b4e96645f6fc18e = L.marker(
+            var marker_d8452997458fcfe91f7ea0419f6097f5 = L.marker(
                 [32.45, -93.82],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_ac8e8306c25c6916a0887dd8238ac99f = L.divIcon({
+            var div_icon_7f4fe8287a533a70700ebfe0c81d6458 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Shreveport LA\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Shreveport LA\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2887,7 +2887,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_5ce4618efc105c344b4e96645f6fc18e.bindTooltip(
+            marker_d8452997458fcfe91f7ea0419f6097f5.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Shreveport LA<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2898,7 +2898,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_5ce4618efc105c344b4e96645f6fc18e.getElement();
+                    const element = marker_d8452997458fcfe91f7ea0419f6097f5.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2906,17 +2906,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_5ce4618efc105c344b4e96645f6fc18e.setIcon(div_icon_ac8e8306c25c6916a0887dd8238ac99f);
+                marker_d8452997458fcfe91f7ea0419f6097f5.setIcon(div_icon_7f4fe8287a533a70700ebfe0c81d6458);
             
     
-            var marker_d09d674014edc9d400ce7c79c13450dc = L.marker(
+            var marker_5c02a9016ab70dfb5b244ba2e8cbd27a = L.marker(
                 [30.12, -93.22],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_382673d800a133d2385b6de66bdedae2 = L.divIcon({
+            var div_icon_0eb6af4bd89ac1b11ef114f7aee286e2 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Lake Charles LA\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Lake Charles LA\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2924,7 +2924,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_d09d674014edc9d400ce7c79c13450dc.bindTooltip(
+            marker_5c02a9016ab70dfb5b244ba2e8cbd27a.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Lake Charles LA<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2935,7 +2935,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_d09d674014edc9d400ce7c79c13450dc.getElement();
+                    const element = marker_5c02a9016ab70dfb5b244ba2e8cbd27a.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2943,17 +2943,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_d09d674014edc9d400ce7c79c13450dc.setIcon(div_icon_382673d800a133d2385b6de66bdedae2);
+                marker_5c02a9016ab70dfb5b244ba2e8cbd27a.setIcon(div_icon_0eb6af4bd89ac1b11ef114f7aee286e2);
             
     
-            var marker_a966d8bbb203e009b29174aace9377bc = L.marker(
+            var marker_5434747cc8ffc6284d7c476b41414500 = L.marker(
                 [30.33, -89.82],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_142c9587103b2d159bd997d5542932ab = L.divIcon({
+            var div_icon_5813df8acad324d4b977f280a9768f21 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027New Orleans LA\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027New Orleans LA\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2961,7 +2961,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_a966d8bbb203e009b29174aace9377bc.bindTooltip(
+            marker_5434747cc8ffc6284d7c476b41414500.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>New Orleans LA<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -2972,7 +2972,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_a966d8bbb203e009b29174aace9377bc.getElement();
+                    const element = marker_5434747cc8ffc6284d7c476b41414500.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2980,17 +2980,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_a966d8bbb203e009b29174aace9377bc.setIcon(div_icon_142c9587103b2d159bd997d5542932ab);
+                marker_5434747cc8ffc6284d7c476b41414500.setIcon(div_icon_5813df8acad324d4b977f280a9768f21);
             
     
-            var marker_6c2ffe02d738f964a657d96aba92e5ad = L.marker(
+            var marker_9548c08d8dc94b59ee82b77776d7a17d = L.marker(
                 [19.72, -155.05],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_53b4681589c1d0c07c4afb2d7dab7ac6 = L.divIcon({
+            var div_icon_c31bdaa222b5d8f0dfacbb28a29cccc4 = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Hilo\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Hilo\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -2998,7 +2998,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_6c2ffe02d738f964a657d96aba92e5ad.bindTooltip(
+            marker_9548c08d8dc94b59ee82b77776d7a17d.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Hilo<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -3009,7 +3009,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_6c2ffe02d738f964a657d96aba92e5ad.getElement();
+                    const element = marker_9548c08d8dc94b59ee82b77776d7a17d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -3017,17 +3017,17 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_6c2ffe02d738f964a657d96aba92e5ad.setIcon(div_icon_53b4681589c1d0c07c4afb2d7dab7ac6);
+                marker_9548c08d8dc94b59ee82b77776d7a17d.setIcon(div_icon_c31bdaa222b5d8f0dfacbb28a29cccc4);
             
     
-            var marker_bd66f8242286fc548bcf7463bbee82e1 = L.marker(
+            var marker_cce449fe8ec48aefa3ae61fefd4089a7 = L.marker(
                 [21.99, -159.34],
                 {
 }
-            ).addTo(map_f48a90762f54ddf0b9aecb9cade14ea8);
+            ).addTo(map_a25fd9a17612bb83ebc6f6193e06685e);
         
     
-            var div_icon_85af2c2ee2ccaaec69acdd8ec9ed7731 = L.divIcon({
+            var div_icon_a5810a50b6f13b9207851c218a98deeb = L.divIcon({
   "html": "\n    \u003cdiv style=\"display:flex;flex-direction:row;align-items:center;\"\u003e\n      \n      \u003csvg width=\"26\" height=\"26\" viewBox=\"0 0 22 22\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0;\"\u003e\n        \u003cpath d=\"M11,11 L11,1 A10,10 0 0,0 11,21 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Lihue\u0027)\"/\u003e\n        \u003cpath d=\"M11,11 L11,21 A10,10 0 0,0 11,1 Z\" fill=\"#bbbbbb\" stroke=\"#333\" stroke-width=\"0.7\"\n              style=\"cursor:pointer\" onclick=\"openSoundingBoth(\u0027Lihue\u0027)\"/\u003e\n      \u003c/svg\u003e\n      \n    \u003c/div\u003e\n    ",
   "iconSize": [26, 26],
   "iconAnchor": [13, 13],
@@ -3035,7 +3035,7 @@ function openSoundingBoth(stationKey) {
 });
         
     
-            marker_bd66f8242286fc548bcf7463bbee82e1.bindTooltip(
+            marker_cce449fe8ec48aefa3ae61fefd4089a7.bindTooltip(
                 `<div>
                      <span style='font-size:14px;'>Lihue<br>00Z: ✗<br>12Z: ✗</span>
                  </div>`,
@@ -3046,7 +3046,7 @@ function openSoundingBoth(stationKey) {
         
     
                 {
-                    const element = marker_bd66f8242286fc548bcf7463bbee82e1.getElement();
+                    const element = marker_cce449fe8ec48aefa3ae61fefd4089a7.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -3054,7 +3054,7 @@ function openSoundingBoth(stationKey) {
                         element.style.marginTop = "";
                     }
                 }
-                marker_bd66f8242286fc548bcf7463bbee82e1.setIcon(div_icon_85af2c2ee2ccaaec69acdd8ec9ed7731);
+                marker_cce449fe8ec48aefa3ae61fefd4089a7.setIcon(div_icon_a5810a50b6f13b9207851c218a98deeb);
             
 </script>
 </html>
