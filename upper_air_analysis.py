@@ -2611,6 +2611,9 @@ WYOMING_BASE = 'https://weather.uwyo.edu/wsgi/sounding'
 UA_HOURS     = [0, 12]
 UA_WORKERS   = 6
 UA_TIMEOUT   = 25
+REQUIRE_WYOMING      = True   # set False to publish surface-only maps when Wyoming is down
+MIN_WYOMING_STATIONS = 10     # fewer real sounding stations than this = failed run (76 defined)
+WY_DOWN_AFTER        = 18     # (2026-12-22, CN) this many requests without any answer at all = Wyoming not reachable, stop (~75 s)
 
 
 
@@ -2649,7 +2652,24 @@ def _wy_debug(msg):
         _wy_debug_n[0] += 1
         print(f'DEBUG wyoming [{_wy_debug_n[0]}/{_WY_DEBUG_MAX}]: {msg}')
 
+# (2026-12-22, CN) Wyoming not reachable from this runner (Dec 17 + 22: every request timed out until the 30 min job limit).
+# Counts requests with no answer; one answer of any kind, even an error page, switches this check off for the whole run.
+_wy_net      = {'answered': False, 'no_answer': 0, 'down': False}
+_wy_net_lock = threading.Lock()
+
+def _wy_net_note(answered):
+    with _wy_net_lock:
+        if answered:
+            _wy_net['answered'] = True
+            _wy_net['down']     = False
+        elif not _wy_net['answered']:
+            _wy_net['no_answer'] += 1
+            if _wy_net['no_answer'] >= WY_DOWN_AFTER:
+                _wy_net['down'] = True
+
 def fetch_raw(stn, hour, timeout=None):
+    if _wy_net['down']:
+        return None      # skip the rest, the run stops right after this step
     dt     = get_sounding_dt(hour)
     dt_str = f'{dt.strftime("%Y-%m-%d")} {hour}:00:00'
     url    = f'{WYOMING_BASE}?datetime={quote(dt_str)}&id={stn["wmo"]}&src=BUFR&type=TEXT:LIST'
@@ -2661,6 +2681,7 @@ def fetch_raw(stn, hour, timeout=None):
             except requests.exceptions.SSLError:
                 # weather.uwyo.edu cert chain fails verification on the runner — public data, retry unverified
                 r = requests.get(url, timeout=timeout or UA_TIMEOUT, verify=False)
+            _wy_net_note(True)
             if r.status_code not in (429, 503):
                 break
             # server busy — back off (5 s, 10 s) with jitter so the workers don't retry in lockstep
@@ -2678,6 +2699,8 @@ def fetch_raw(stn, hour, timeout=None):
                 return None
         return txt
     except Exception as e:
+        if isinstance(e, (requests.exceptions.ConnectionError, requests.exceptions.Timeout)):
+            _wy_net_note(False)
         _wy_debug(f'{stn["id"]} {hour:02d}Z exception {type(e).__name__}: {e}')
         return None
 
@@ -2890,6 +2913,15 @@ def fetch_all(stations, hours=UA_HOURS, workers=UA_WORKERS):
 
 # ── Run ────────────────────────────────────────────────────────────────────
 raw_rows, _status = fetch_all(UPPER_AIR_STATIONS)
+
+if REQUIRE_WYOMING and _wy_net['down']:
+    _wy_msg = (f'Wyoming not reachable: weather.uwyo.edu did not answer {_wy_net["no_answer"]} requests in a row '
+               f'- map NOT published, the last good map stays live. Run it again later.')
+    print('\n' + '=' * 60)
+    print(f'✘ ABORT: {_wy_msg}')
+    print('=' * 60)
+    print(f'::error title=Wyoming not reachable::{_wy_msg}', flush=True)
+    raise SystemExit(1)
 
 # ── Build raw data table ───────────────────────────────────────────────────
 print(f'Parsing {len(raw_rows)} level rows into DataFrame...', end=' ', flush=True)
@@ -3320,8 +3352,7 @@ import numpy as np
 
 
 # ── Hard stop: Wyoming soundings are the core product ─────────────────────
-REQUIRE_WYOMING      = True   # set False to publish surface-only maps when Wyoming is down
-MIN_WYOMING_STATIONS = 10     # fewer real sounding stations than this = failed run (76 defined)
+# (REQUIRE_WYOMING and MIN_WYOMING_STATIONS are set at the top of Cell UA-2)
 _wy_n_stations = ua_raw_df['icao'].nunique() if not ua_raw_df.empty else 0
 print(f'Wyoming sounding stations after rescue passes: {_wy_n_stations}')
 if REQUIRE_WYOMING and _wy_n_stations < MIN_WYOMING_STATIONS:
