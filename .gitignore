@@ -1,0 +1,9 @@
+# Made by the workflows, kept in the release "site-files" - never commit these
+output/
+files/
+pages/
+*.zip
+llj_index.html
+have.txt
+.run-start
+__pycache__/
