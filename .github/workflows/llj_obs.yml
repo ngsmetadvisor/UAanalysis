@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: write      # to replace the files in the release
   pages: write
   id-token: write
 
@@ -36,50 +36,44 @@ jobs:
       - name: Run LLJ soundings
         env:
           LLJ_OUTPUT_DIR: output/llj_obs
-        run: python llj_obs.py
-
-      # ── Reassemble the full Pages site from what's already committed,
-      #    so deploying here doesn't wipe out the synoptic map / ua_availability ──
-      - name: Prepare Pages output
         run: |
-          mkdir -p pages/llj_obs
-          [ -f output/synoptic_map.html ] && cp output/synoptic_map.html pages/index.html || true
-          [ -f output/ua_availability.html ] && cp output/ua_availability.html pages/ua_availability.html || true
-          cp output/llj_obs/index.html pages/llj_obs/index.html
+          touch .run-start
+          python llj_obs.py
+
+      # -- Keep the newest files in the release "site-files" (not committed: every commit stayed in the history for good) --
+      - name: Save the LLJ page and zips to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if ! gh release view site-files > /dev/null 2>&1; then
+            gh release create site-files --prerelease --latest=false --title "Newest site files" \
+              --notes "Made by the workflows. Each run replaces its own files. Do not delete." \
+              || gh release view site-files > /dev/null      # the other workflow made it at the same moment
+          fi
+          put() { for i in 1 2 3; do gh release upload site-files "$@" --clobber && return 0; sleep 15; done; return 1; }
+          # zips: the ones made by this run, plus any older one the release does not have yet (moves the old archive over once)
+          gh release view site-files --json assets --jq '.assets[].name' > have.txt
           shopt -s nullglob
-          for prefix in winds soundings; do
-            files=(output/llj_obs/${prefix}_*.zip)
-            [ ${#files[@]} -eq 0 ] && continue
-            latest=$(printf '%s\n' "${files[@]}" | sort | tail -n 1)
-            cp "$latest" pages/llj_obs/
+          for f in output/llj_obs/winds_*.zip output/llj_obs/soundings_*.zip; do
+            if [ "$f" -nt .run-start ] || ! grep -qxF "$(basename "$f")" have.txt; then put "$f"; fi
           done
-      # ── Prune the archive: keep the newest 7 zips of each type ──
-      - name: Prune old LLJ zips
-        run: |
-          shopt -s nullglob
+          # the page goes after the zips it links to
+          cp output/llj_obs/index.html llj_index.html
+          put llj_index.html
+          # keep the newest 7 zips of each type (sorted by date, then 00Z / 12Z)
+          gh release view site-files --json assets --jq '.assets[].name' > have.txt
           for prefix in winds soundings; do
-            files=(output/llj_obs/${prefix}_*.zip)
-            n=${#files[@]}
-            if [ "$n" -gt 7 ]; then
-              printf '%s\n' "${files[@]}" | sort | head -n $((n-7)) | xargs -r rm -f --
-            fi
+            { grep -E "^${prefix}_.*\.zip$" have.txt || true; } | awk -F_ '{print $3, $2, $0}' | sort | awk '{print $3}' | head -n -7 |
+              while read -r old; do gh release delete-asset site-files "$old" --yes; done
           done
 
-      # ── Commit the LLJ output back to the repo (archive) ──
-      - name: Commit output to repository
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A output/llj_obs
-          git diff --cached --quiet || \
-            git commit -m "chore: update LLJ soundings $(date -u +'%Y-%m-%d %H%MZ')"
-          git fetch origin main
-          git push --force-with-lease origin HEAD:main
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: pages
-
-      - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v4
+  # -- Publish the whole site (deploy_site.yml). If only this job fails, use "Re-run failed jobs": no new maps needed --
+  deploy:
+    needs: run-llj-obs
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy_site.yml

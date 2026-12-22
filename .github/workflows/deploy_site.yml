@@ -1,0 +1,90 @@
+name: Deploy UA site
+
+# (2026-12-22, CN) Builds the whole GitHub Pages site and publishes it. Upper Air Analysis and LLJ Soundings both call this
+# file as their last job, so the deploy code is in one place. "Run workflow" re-publishes the newest files without making new maps:
+# https://github.com/ngsmetadvisor/UAanalysis/actions/workflows/deploy_site.yml
+#
+# The maps are NOT committed to the repo any more (that made it 15.8 GB). Each workflow keeps its newest files in the
+# release "site-files", where a new file replaces the old one: https://github.com/ngsmetadvisor/UAanalysis/releases/tag/site-files
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: ua-pages-site          # one deploy at a time; the second waits, then publishes the newest files of both
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SITE: https://ngsmetadvisor.github.io/UAanalysis
+      ART: github-pages-${{ github.run_attempt }}     # own name per attempt, so "Re-run failed jobs" works
+    steps:
+      - name: Build the site from the release files
+        run: |
+          set -euo pipefail
+          mkdir -p files pages/llj_obs
+          # get <file in the release> <place on the site>: 3 tries, then keep the copy that is on the live site now.
+          # No copy at all = stop here, so a page is never wiped from the site.
+          get() {
+            for i in 1 2 3; do
+              if gh release download site-files -p "$1" -D files --clobber && [ -s "files/$1" ]; then
+                cp "files/$1" "pages/$2"; echo "$2: from the release"; return 0
+              fi
+              if [ "$i" -lt 3 ]; then sleep 20; fi
+            done
+            if curl -fsSL --retry 3 "$SITE/$2" -o "pages/$2" && [ -s "pages/$2" ]; then
+              echo "::warning::$1 is not in the release - kept the copy from the live site"; return 0
+            fi
+            echo "::error::$1 is not in the release and not on the live site - nothing published"; return 1
+          }
+          get synoptic_map.html    index.html
+          get ua_availability.html ua_availability.html
+          get llj_index.html       llj_obs/index.html
+          gh release download site-files -p 'winds_*.zip' -p 'soundings_*.zip' -D pages/llj_obs --clobber \
+            || echo "::warning::LLJ zips could not be downloaded - the site goes out without them"
+          ls -lhR pages
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: ${{ env.ART }}
+          path: pages
+
+      # GitHub sometimes lists a new artifact a few seconds late, and the deploy then fails with 'No artifacts named ...
+      # were found' although the upload worked (Dec 16, 18 and 21). So: wait, and try up to 3 times.
+      - name: Wait for the artifact to be listed
+        run: sleep 15
+      - name: Deploy to GitHub Pages
+        id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.ART }}
+      - name: Wait before deploy try 2
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy to GitHub Pages (try 2)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.ART }}
+      - name: Wait before deploy try 3
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 120
+      - name: Deploy to GitHub Pages (try 3)
+        if: steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.ART }}
